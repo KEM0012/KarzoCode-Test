@@ -3,7 +3,7 @@
 
 A secure and scalable Authentication REST API built with **Express.js**, **TypeScript**, **MongoDB**, **JWT**, and **bcrypt**.
 
-## 🚀 Features
+## 🚀  Features
 
 - User Registration
 - Login using Email or Username
