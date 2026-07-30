@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🔐 Express Authentication API
 
 A secure and scalable Authentication REST API built with **Express.js**, **TypeScript**, **MongoDB**, **JWT**, and **bcrypt**.
@@ -92,3 +93,6 @@ MIT License
 **Kariem Tamer**
 
 Computer Science Student | Backend Developer
+=======
+# KarzoCode-Test
+>>>>>>> 51574f135a3fcc20342902509cdfd6411f382e27
